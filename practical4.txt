@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan School of Technology</title>
+    <style>
+        body {
+            background-color: #f0f4f8; /* Light blue-grey background */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #000;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #1a365d; /* Dark blue */
+            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            border-bottom: 2px solid #ccc;
+        }
+
+        .nav-btn {
+            background-color: #2b5c8f;
+            color: white;
+            text-decoration: none;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            border: 1px solid #1a365d;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Section Cards */
+        .section-card {
+            background-color: #ffffff;
+            border: 1px solid #d1d9e6;
+            padding: 20px 25px;
+            margin-bottom: 15px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Typography */
+        h2 {
+            color: #000080; /* Navy Blue */
+            text-decoration: underline;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #000080; /* Navy Blue */
+            font-size: 15px;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 13px;
+            line-height: 1.5;
+            margin: 8px 0;
+        }
+
+        ul {
+            font-size: 13px;
+            line-height: 1.6;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            padding-left: 30px;
+        }
+
+        .vision { color: #8b0000; } /* Dark Red */
+        .mission { color: #006400; } /* Dark Green */
+        .bold-title { font-weight: bold; }
+
+        /* Faculty Section */
+        .faculty-container {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .faculty-member {
+            font-size: 13px;
+            text-align: center;
+        }
+        
+        .faculty-icon {
+            font-size: 24px;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        /* Badges / Tags */
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .badge {
+            background-color: #e0f2f1;
+            border: 1px solid #b2dfdb;
+            padding: 6px 12px;
+            font-size: 12px;
+            color: #000;
+        }
+
+        /* Links */
+        a {
+            color: #0000ee;
+            text-decoration: underline;
+        }
+    </style>
+    <!-- FontAwesome for user icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="nav-btn">HOME</a>
+        <a href="#" class="nav-btn">ABOUT US</a>
+        <a href="#" class="nav-btn">COURSES</a>
+        <a href="#" class="nav-btn">CONTACT US</a>
+        <a href="#" class="nav-btn">PORTFOLIO</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- Section 1: Titan School -->
+        <div class="section-card">
+            <h2>Titan School of Technology</h2>
+            <p class="vision"><span class="bold-title">Our Vision:</span> Empowering Global Leaders: To shape confident, creative, and compassionate lifelong learners who drive positive change in the world.</p>
+            <p class="mission"><span class="bold-title">Our Mission:</span> Holistic Development: To provide a rigorous, value-based curriculum that fosters critical thinking, moral integrity, and all-around student growth.</p>
+            
+            <h3>Why Choose Titan?</h3>
+            <ul>
+                <li><strong>Industry-Focused Learning</strong> - Practical education designed for real-world technology.</li>
+                <li><strong>Expert Faculty</strong> - Learn from experienced and qualified educators.</li>
+                <li><strong>Modern Infrastructure</strong> - Advanced labs, smart classrooms and modern facilities.</li>
+                <li><strong>Career Development</strong> - Helping students develop skills for future careers.</li>
+            </ul>
+        </div>
+
+        <!-- Section 2: About Us -->
+        <div class="section-card">
+            <h2>About Us</h2>
+            
+            <div class="faculty-container">
+                <div class="faculty-member">
+                    Faculty 1: Mr. Babrados<br>
+                    <i class="fa-solid fa-user faculty-icon"></i>
+                </div>
+                <div class="faculty-member">
+                    Faculty 2: Mr. Binod<br>
+                    <i class="fa-solid fa-user faculty-icon"></i>
+                </div>
+                <div class="faculty-member">
+                    Faculty 3: Mr. Vishwanath<br>
+                    <i class="fa-solid fa-user faculty-icon"></i>
+                </div>
+            </div>
+
+            <h3>Campus & Facilities</h3>
+            <div class="badge-container">
+                <div class="badge">Smart Classrooms</div>
+                <div class="badge">Advanced Computer Labs</div>
+                <div class="badge">Innovation & Robotics Lab</div>
+                <div class="badge">Digital Library</div>
+                <div class="badge">Student Collaboration Spaces</div>
+                <div class="badge">Seminar & Workshop Hall</div>
+            </div>
+        </div>
+
+        <!-- Section 3: Courses Offered -->
+        <div class="section-card">
+            <h2>Courses Offered</h2>
+            <h3>Programs We Offer</h3>
+            <ul>
+                <li>Computer Science & Engineering</li>
+                <li>Artificial Intelligence & Data Science</li>
+                <li>Cybersecurity</li>
+                <li>Web & Software Development</li>
+                <li>Robotics & Automation</li>
+            </ul>
+        </div>
+
+        <!-- Section 4: Contact Us -->
+        <div class="section-card">
+            <h2>Contact Us</h2>
+            <p>For Any Queries:</p>
+            <p>Email Address: <a href="mailto:info@titanschool.com">info@titanschool.com</a></p>
+            <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+```[cite: 1]
