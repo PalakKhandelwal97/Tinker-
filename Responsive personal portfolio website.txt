@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palak Khandelwal | Portfolio</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+        body { background: #f4f6f9; color: #222; display: flex; flex-direction: column; min-height: 100vh; }
+
+        /* Hide Radio Buttons */
+        input[type="radio"] { display: none; }
+
+        /* Header & Nav */
+        header { background: #1565c0; color: #fff; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; }
+        nav label { cursor: pointer; padding: 6px 12px; border-radius: 4px; margin-left: 5px; display: inline-block; }
+        nav label:hover { background: #0d47a1; }
+
+        /* Tab Switching Logic */
+        main { max-width: 900px; width: 100%; margin: 20px auto; padding: 0 15px; flex: 1; }
+        .page { display: none; }
+        #t1:checked ~ main #p1, #t2:checked ~ main #p2, 
+        #t3:checked ~ main #p3, #t4:checked ~ main #p4 { display: block; }
+
+        /* Cards & Layout */
+        .card { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 15px; border: 1px solid #ddd; }
+        .row { display: flex; gap: 15px; margin-top: 15px; }
+        .box { flex: 1; background: #f8fafc; padding: 15px; border-radius: 6px; border: 1px solid #e2e8f0; }
+        h1, h2 { color: #1565c0; margin-bottom: 10px; }
+        ul { margin-left: 20px; margin-top: 8px; }
+
+        /* Hero & Buttons */
+        .hero { display: flex; align-items: center; gap: 20px; background: #e3f2fd; border-left: 5px solid #1565c0; }
+        .hero img { width: 110px; height: 110px; border-radius: 50%; border: 3px solid #1565c0; }
+        .btn { display: inline-block; margin-top: 10px; background: #1565c0; color: #fff; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+
+        /* Gallery & Form */
+        .gallery img { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; margin-bottom: 8px; }
+        input, textarea { width: 100%; padding: 8px; margin: 6px 0 12px; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #1565c0; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+
+        footer { background: #1e293b; color: #fff; text-align: center; padding: 12px; margin-top: auto; font-size: 0.9rem; }
+
+        /* Mobile Responsive */
+        @media (max-width: 650px) {
+            header, .hero, .row { flex-direction: column; text-align: center; }
+            nav { margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Page Controls -->
+    <input type="radio" name="nav" id="t1" checked>
+    <input type="radio" name="nav" id="t2">
+    <input type="radio" name="nav" id="t3">
+    <input type="radio" name="nav" id="t4">
+
+    <header>
+        <h2>Palak Khandelwal</h2>
+        <nav>
+            <label for="t1">Home</label>
+            <label for="t2">About</label>
+            <label for="t3">Projects</label>
+            <label for="t4">Contact</label>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <div id="p1" class="page">
+            <div class="card hero">
+                <img src="https://placehold.co/150/1565c0/fff?text=PK" alt="Profile">
+                <div>
+                    <h1>Hi, I'm Palak Khandelwal</h1>
+                    <p><b>1st-Year B.Tech CSE Student</b> at Symbiosis Institute of Technology, Nagpur.</p>
+                    <label for="t3" class="btn">View Projects &rarr;</label>
+                </div>
+            </div>
+            <div class="card">
+                <h2>What I Do</h2>
+                <div class="row">
+                    <div class="box"><h3>Web Design</h3><p>Building responsive sites with HTML5 &amp; CSS3.</p></div>
+                    <div class="box"><h3>Programming</h3><p>Problem solving with C, C++, and Python.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div id="p2" class="page card">
+            <h2>About &amp; Skills</h2>
+            <p>Pursuing B.Tech in Computer Science and Engineering at SIT Nagpur.</p>
+            <div class="row">
+                <div class="box">
+                    <h3>Skills</h3>
+                    <ul>
+                        <li>HTML5, CSS3, Flexbox</li>
+                        <li>C, C++, Python Basics</li>
+                        <li>VS Code, GitHub</li>
+                    </ul>
+                </div>
+                <div class="box">
+                    <h3>Hobbies</h3>
+                    <ul>
+                        <li>Coding &amp; Tech</li>
+                        <li>Music &amp; Sports</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div id="p3" class="page card">
+            <h2>Projects Gallery</h2>
+            <div class="row gallery">
+                <div class="box">
+                    <img src="https://placehold.co/300x150/1565c0/fff?text=Portfolio" alt="Project 1">
+                    <h3>Portfolio Website</h3>
+                    <p>Responsive HTML &amp; CSS site.</p>
+                </div>
+                <div class="box">
+                    <img src="https://placehold.co/300x150/1e88e5/fff?text=EduLearn" alt="Project 2">
+                    <h3>EduLearn Portal</h3>
+                    <p>Educational course webpage.</p>
+                </div>
+                <div class="box">
+                    <img src="https://placehold.co/300x150/0d47a1/fff?text=Admission+Form" alt="Project 3">
+                    <h3>Admission Form</h3>
+                    <p>HTML5 student form.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="p4" class="page card">
+            <h2>Contact Me</h2>
+            <p style="margin-bottom: 12px;"><b>Email:</b> khandelwalpalak2008@gmail.com | <b>Phone:</b> +91 8788898197</p>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="3" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>&copy; 2026 Palak Khandelwal | Nagpur, India</footer>
+
+</body>
+</html>
